@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Aurora - Inicio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+
+    <nav>
+        <a href="index.html" class="logo">CaféAurora</a>
+        <div class="nav-links" id="nav-links">
+            <a href="index.html">Inicio</a>
+            <a href="menu.html">Menú</a>
+            <a href="sobreNosotros.html">Sobre mí</a>
+            <a href="galeria.html">Galería</a>
+
+            <a href="contacto.html" class="btn-reserva">Reservar mesa</a>
+        </div>
+        <button class="menu-toggle" id="menu-toggle">
+            <i data-lucide="menu"></i>
+        </button>
+    </nav>
+
+    <div class="container menu-section">
+        <div style="text-align: center; margin-bottom: 50px;">
+            <p class="text-subtitle">NUESTRA CARTA</p>
+            <h1 class="section-title-large">Sabores que inspiran</h1>
+            <p style="max-width: 600px; margin: 20px auto; color: #666;">Seleccionamos los mejores granos y los
+                ingredientes más frescos para que cada bocado y cada sorbo sean una experiencia memorable.</p>
+        </div>
+
+        <div class="menu-category">
+            <h2 class="section-title">Café & Calientes</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Espresso Doble</h3>
+                        <span class="price">$3.50</span>
+                    </div>
+                    <p>La esencia pura del café. Intenso, con cuerpo y una crema perfecta.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Cappuccino Artesanal</h3>
+                        <span class="price">$4.50</span>
+                    </div>
+                    <p>Espresso equilibrado con leche texturizada y una suave capa de espuma.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Latte Vainilla</h3>
+                        <span class="price">$5.00</span>
+                    </div>
+                    <p>Suave y cremoso, con un toque natural de vainilla de Madagascar.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Flat White</h3>
+                        <span class="price">$4.20</span>
+                    </div>
+                    <p>Doble ristretto con leche finamente texturizada. Sedoso y potente.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Chocolate Caliente</h3>
+                        <span class="price">$4.80</span>
+                    </div>
+                    <p>Cacao 70% origen, derretido lentamente con leche y especias.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Infusiones Botánicas</h3>
+                        <span class="price">$3.50</span>
+                    </div>
+                    <p>Selección de hierbas orgánicas y frutas deshidratadas para el alma.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Category: Bebidas Frías -->
+        <div class="menu-category">
+            <h2 class="section-title">Refrescantes</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Cold Brew</h3>
+                        <span class="price">$4.50</span>
+                    </div>
+                    <p>Maceración en frío por 18 horas. Notas dulces y baja acidez.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Iced Latte</h3>
+                        <span class="price">$5.00</span>
+                    </div>
+                    <p>Nuestro clásico latte servido sobre hielo. Refrescante y energizante.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Smoothie Verde</h3>
+                        <span class="price">$6.00</span>
+                    </div>
+                    <p>Espinaca, mango, piña y agua de coco. Un boost de vitaminas.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Limonada de Coco</h3>
+                        <span class="price">$5.50</span>
+                    </div>
+                    <p>Cremosa limonada con leche de coco y ralladura de limón.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Category: Pastelería -->
+        <div class="menu-category">
+            <h2 class="section-title">Pastelería de la Casa</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Croissant de Almendras</h3>
+                        <span class="price">$4.50</span>
+                    </div>
+                    <p>Relleno de frangipane y cubierto con almendras laminadas tostadas.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Tarta de Zanahoria</h3>
+                        <span class="price">$5.00</span>
+                    </div>
+                    <p>Húmeda, especiada y con un frosting de queso crema ligero y nueces.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Cheesecake de Frutos Rojos</h3>
+                        <span class="price">$5.50</span>
+                    </div>
+                    <p>Base crujiente, relleno cremoso horneado y compota casera.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Avocado Toast</h3>
+                        <span class="price">$8.50</span>
+                    </div>
+                    <p>Pan de masa madre, palta laminada, huevo pochado y semillas de sésamo.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- FINAL CTA -->
+        <section class="final-cta">
+            <h2 class="text-green-cta">¿No sabes qué elegir?</h2>
+            <p style="margin-bottom: 20px;">Nuestro equipo puede recomendarte el maridaje perfecto.</p>
+            <a href="contacto.html" class="btn btn-large">Reserva una cita</a>
+        </section>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Menú principal</h4>
+                    <p>Inicio</p>
+                    <p>Sobre mí</p>
+                    <p>Servicios</p>
+                    <p>Contacto</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Servicios</h4>
+                    <p>Café de origen</p>
+                    <p>Repostería</p>
+                    <p>Suscripciones</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Modalidades</h4>
+                    <p>Presencial</p>
+                    <p>Delivery</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Café Aurora - Clase 5 More Academy</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons()
+    </script>
+</body>
+
+</html>

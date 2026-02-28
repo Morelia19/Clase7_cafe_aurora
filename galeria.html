@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Aurora - Galería</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+    <nav>
+        <a href="index.html" class="logo">CaféAurora</a>
+        <div class="nav-links" id="nav-links">
+            <a href="index.html">Inicio</a>
+            <a href="menu.html">Menú</a>
+            <a href="sobreNosotros.html"> Sobre Nosotros</a>
+            <a href="galeria.html">Galería</a>
+            <a href="https://wa.link/bl23i6" class="btn-reserva">Reservar</a>
+        </div>
+        <button class="menu-toggle" id="menu-toggle">
+            <i data-lucide="menu"></i>
+        </button>
+    </nav>
+
+    <section class="container">
+        <section class="gallery-header gallery-title">
+            <h1>Momentos en Aurora</h1>
+            <p>Un vistazo a nuestro rincón de bienestar.</p>
+        </section>
+        <section class="gallery-grid">
+            <div class="gallery-item">
+                <img src="img/principal.jpeg" alt="Ambiente" class="img-cover">
+            </div>
+            <div class="gallery-item">
+                <img src="img/delivery.jpeg" alt="Ambiente" class="img-cover">
+            </div>
+            <div class="gallery-item">
+                <img src="img/barista.jpeg" alt="Ambiente" class="img-cover">
+            </div>
+            <div class="gallery-item">
+                <img src="img/familiar.jpeg" alt="Ambiente" class="img-cover">
+            </div>
+            <div class="gallery-item">
+                <img src="img/mensual.jpeg" alt="Ambiente" class="img-cover">
+            </div>
+            <div class="gallery-item">
+                <img src="img/delivery.jpeg" alt="Ambiente" class="img-cover">
+            </div>
+        </section>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Menú principal</h4>
+                    <p>Inicio</p>
+                    <p>Sobre mí</p>
+                    <p>Servicios</p>
+                    <p>Contacto</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Servicios</h4>
+                    <p>Café de origen</p>
+                    <p>Repostería</p>
+                    <p>Suscripciones</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Modalidades</h4>
+                    <p>Presencial</p>
+                    <p>Delivery</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Café Aurora - Clase 5 More Academy</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons()
+    </script>
+</body>
+
+</html>
